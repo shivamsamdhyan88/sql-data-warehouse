@@ -1,0 +1,25 @@
+# SQL Server
+*.mdf
+*.ldf
+*.ndf
+*.bak
+*.trn
+
+# IDE / Editor
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Instructor / course materials (avoid committing to portfolio)
+docs/Project_Notes_Sketches.pdf
+docs/data_layers.pdf
